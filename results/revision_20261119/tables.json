@@ -135,25 +135,30 @@
   },
   {
     "number": 6,
-    "title": "Consensus and single-split panel performance",
+    "title": "Consensus, single-split and least-frequency panel performance",
     "notes": [
-      "All 101 panels contain 30 CpGs; each was fitted using 10 matched classifier seeds and evaluated on the same 3,186 primary-tumor samples with at most 5 missing CpGs per panel.",
+      "All 111 panels contain 30 CpGs; each was fitted using 10 matched classifier seeds and evaluated on the same 3,186 primary-tumor samples with at most 5 missing CpGs per panel.",
       "Macro-F1 uses the fixed 27-class model axis, including zero scores for classes absent from this common subset (TCGA-KIRP, TCGA-TGCT). Other metric definitions are provided in Figure 2.",
       "The common subset retains 3,186 of 3,683 primary samples and represents 25 tumor classes. Coverage requirements were applied identically to all panels.",
       "Confidence intervals use 2,000 paired bootstrap replicates of known patient groups, stratified by each group’s set of truth classes. Specimens without patient identifiers form separate units; resampling is identical across all panels and seeds.",
       "Selection-frequency association includes single-split panels only, using fixed development-derived frequencies. The bootstrap resamples evaluation samples, not panels. Panels share probes and are not independent biological replications.",
       "Selection frequency is the fraction of the original development folds selecting each CpG. Panel mean frequency averages these fractions across its 30 CpGs. Seed SD describes classifier randomness, not a confidence interval.",
       "This post hoc analysis did not change the locked panel or classifier configuration. Intervals condition on the fitted models, fixed panels and evaluated cohort.",
-      "Source: final eligibility refresh, 10 November 2026, fixed-panel ten-seed analysis.",
+      "Source: fixed-panel ten-seed external comparison, eligibility refresh of 10 November 2026; additional paired metric and least-frequency analyses completed 26 November 2026.",
       "Abbreviations: CI, confidence interval; SD, standard deviation; TCGA, The Cancer Genome Atlas; FFPE, formalin-fixed paraffin-embedded; EPIC, Infinium MethylationEPIC array; HM450, HumanMethylation450 array; AUC, area under the receiver operating characteristic curve; AUPRC, area under the precision–recall curve. NA indicates unavailable or not applicable, never zero.",
       "Cancer-class abbreviations: ACC, adrenocortical carcinoma; BLCA, bladder urothelial carcinoma; BRCA, breast invasive carcinoma; CESC, cervical squamous cell carcinoma and endocervical adenocarcinoma; COAD/READ, colon/rectum adenocarcinoma; ESCA/STAD, esophageal/stomach carcinoma; GBM/LGG, glioblastoma/lower-grade glioma; HNSC, head and neck squamous cell carcinoma; KICH, kidney chromophobe; KIRC, kidney renal clear cell carcinoma; KIRP, kidney renal papillary cell carcinoma; LAML, acute myeloid leukemia; LIHC, liver hepatocellular carcinoma; LUAD, lung adenocarcinoma; LUSC, lung squamous cell carcinoma.",
-      "Cancer-class abbreviations (continued): MESO, mesothelioma; PAAD, pancreatic adenocarcinoma; PCPG, pheochromocytoma and paraganglioma; PRAD, prostate adenocarcinoma; SARC, sarcoma; SKCM, skin cutaneous melanoma; TGCT, testicular germ cell tumors; THCA, thyroid carcinoma; THYM, thymoma; UCEC, uterine corpus endometrial carcinoma; UCS, uterine carcinosarcoma; UVM, uveal melanoma. TCGA project codes in expression analyses remain project-specific. CRC denotes colorectal cancer and GASTRIC denotes gastric cancer in the separate cfDNA analysis."
+      "Cancer-class abbreviations (continued): MESO, mesothelioma; PAAD, pancreatic adenocarcinoma; PCPG, pheochromocytoma and paraganglioma; PRAD, prostate adenocarcinoma; SARC, sarcoma; SKCM, skin cutaneous melanoma; TGCT, testicular germ cell tumors; THCA, thyroid carcinoma; THYM, thymoma; UCEC, uterine corpus endometrial carcinoma; UCS, uterine carcinosarcoma; UVM, uveal melanoma. TCGA project codes in expression analyses remain project-specific. CRC denotes colorectal cancer and GASTRIC denotes gastric cancer in the separate cfDNA analysis.",
+      "Least-frequency controls: 10 panels sampled without replacement within each panel from the 77 probes selected in only 1 of the 100 development-set folds. Probes may recur across control panels. The candidate pool comprised 247 probes selected at least once; never-selected probes were not evaluated.",
+      "Random ties among candidates were resolved using NumPy default_rng with seed 20261126; the exact control-panel memberships are provided in Control probes.",
+      "Control-panel ranks are not assigned in Panel summaries; the original ranking of the consensus and single-split panels is retained.",
+      "All performance differences are consensus minus the comparator-family mean, after averaging the matched classifier seeds. Positive differences favor the consensus panel.",
+      "Confidence intervals condition on the fitted models and chosen panels. For least-frequency controls, they do not include variation over all possible panels that could be drawn from the tied candidate group."
     ],
     "blocks": [
       {
         "file": "Table_S06_01.tsv",
         "title": "Summary",
-        "rows": 7,
+        "rows": 16,
         "columns": 5
       },
       {
@@ -165,14 +170,20 @@
       {
         "file": "Table_S06_03.tsv",
         "title": "Panel summaries",
-        "rows": 101,
+        "rows": 111,
         "columns": 9
       },
       {
         "file": "Table_S06_04.tsv",
         "title": "Panel-seed metrics",
-        "rows": 1010,
+        "rows": 1110,
         "columns": 6
+      },
+      {
+        "file": "Table_S06_05.tsv",
+        "title": "Control probes",
+        "rows": 300,
+        "columns": 3
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "version": "0.2.0",
-  "status": "release",
-  "scope": "Final-paper analysis code, unchanged locked model, synthetic examples, aggregate tables and approved public-accession cohort manifest",
+  "status": "post-release analysis update",
+  "scope": "December consensus-comparison code and aggregate S6 update; locked v0.2.0 model and prior release tags unchanged",
   "files": {
     ".gitattributes": {
       "sha256": "9e32196effd6b18abb2adfca0ae57b2ffde6f47fbc2d1e4685f2211cc64f2ebc",
@@ -20,8 +20,8 @@
       "bytes": 5
     },
     "CHANGELOG.md": {
-      "sha256": "4110e791f976da7b04d9a319874fac48cb3b40823fc9d251a10645f13a7042de",
-      "bytes": 1322
+      "sha256": "dbfa1f5694229d133a4c76aa85c198c690c7e314d00618163883ce12e16fffb8",
+      "bytes": 1589
     },
     "CITATION.cff": {
       "sha256": "6ce0aaa725ae120d6f23a00117b63f85978a88d796b33d3887e0477450cf7107",
@@ -144,8 +144,8 @@
       "bytes": 2190
     },
     "docs/workflows.md": {
-      "sha256": "e99e30012717bf9ca8aa6149e9dde1bb0d603a76a36e8712617bdc3297ae9b7c",
-      "bytes": 28111
+      "sha256": "13013cb6726035732c024c62d43d01435ec725b4b0c5170bfad4d61f1fa96fa6",
+      "bytes": 30688
     },
     "examples/README.md": {
       "sha256": "6f04703588686a74a95432de24ad6993f76a9dddd006db4c2fe5a11ad921d7df",
@@ -212,8 +212,8 @@
       "bytes": 450
     },
     "results/revision_20261119/README.md": {
-      "sha256": "7d5acf7b2629d00943395d107fff99da32abb23e9ad99e937938c2844d0c9a93",
-      "bytes": 3768
+      "sha256": "4ed8bb312c5932ab9cd3cd24b2c8e71b5b0beb7db21f3dafb3ee7c14e706ae09",
+      "bytes": 3810
     },
     "results/revision_20261119/Table_S01_01.tsv": {
       "sha256": "1373506e177a317dfaf528c06daf238f00b8c44ce6cb3e62778ced5e1f8585f3",
@@ -264,20 +264,20 @@
       "bytes": 499
     },
     "results/revision_20261119/Table_S06_01.tsv": {
-      "sha256": "177ef91f0bee994e0e1bf30a5a3f15ed20c56c7021f7aca12596929e5bad0f50",
-      "bytes": 570
+      "sha256": "de09784e2f63a10c17b1fdfb8df760216a542f722b84f146c72acce620aa19b7",
+      "bytes": 1514
     },
     "results/revision_20261119/Table_S06_02.tsv": {
       "sha256": "b7687551068f1d7c72c674ead07e6f26610a7a85565594652aea240e867f08f4",
       "bytes": 697
     },
     "results/revision_20261119/Table_S06_03.tsv": {
-      "sha256": "2bedff6fcba18e726dc789ad62778171b9fd6a86e16851dee9423ec780111570",
-      "bytes": 13866
+      "sha256": "8a136852c915747041f7c408cb7ce466b671e9a1633b3c9b6e42471f45f301ff",
+      "bytes": 15265
     },
     "results/revision_20261119/Table_S06_04.tsv": {
-      "sha256": "b562f30c3a66c2b36e55475bb0da6a07bc84942414ce4a592b3d7ff4984abc24",
-      "bytes": 94649
+      "sha256": "0a6748ffa4430ecae493be8dae6bdfeaed9e619aae0f9f2185740e06b488df89",
+      "bytes": 104419
     },
     "results/revision_20261119/Table_S07_01.tsv": {
       "sha256": "0159a6a31451bc8cc2a1f0c9c7bd70fae63d2e0c3dc114b74e270c00b45007eb",
@@ -500,12 +500,12 @@
       "bytes": 557
     },
     "results/revision_20261119/manifest.tsv": {
-      "sha256": "8fd400a79742e1b44b0797cd8f20398b5aeebb3c88160979e5a20bf7eb69555f",
-      "bytes": 6441
+      "sha256": "b30f4bd224fc3ef7b0cbd8a3d9fbb8d2de858fa53a060bbede0af4903226d0db",
+      "bytes": 6533
     },
     "results/revision_20261119/tables.json": {
-      "sha256": "f98021a9d46dfc0497b827991de11cc13bb1b677532435cb6c33aab7ab065b93",
-      "bytes": 53288
+      "sha256": "025c099973d9e7d480e2075ae1bec8c1eda75d720d8358302f95924baa453eb0",
+      "bytes": 54534
     },
     "scripts/__init__.py": {
       "sha256": "edc6676a236e408023aeefb35cd4d8f064f66a7539552dcf7684fdcd2b8ad658",
@@ -818,6 +818,27 @@
     "uv.lock": {
       "sha256": "6eb6d2e89039e88ee6cc999eb480fec2e10fdb350ff827d350ac5c617b473275",
       "bytes": 106670
+    },
+    "results/revision_20261119/Table_S06_05.tsv": {
+      "sha256": "cc204a377194d919d254919ab4e2fc94e44b836f64a51f6982febd405f8e29f2",
+      "bytes": 9625
+    },
+    "scripts/prepare_panel_controls.py": {
+      "sha256": "ec71c823809f31bb726164543d1197e1aee950e294ae253697a23b815696b037",
+      "bytes": 1399
+    },
+    "scripts/summarize_panel_controls.py": {
+      "sha256": "89a43fc09d30ee66c92c4924ca52ab286df11fbdff3cf604bb7c5e180a87076e",
+      "bytes": 3402
+    },
+    "src/minicpg/panel_controls.py": {
+      "sha256": "aef8e0533bd2fa530b08e12d31551fedcd6504728a3db4433cb4b5a0d6f7ab42",
+      "bytes": 5665
+    },
+    "tests/test_panel_controls.py": {
+      "sha256": "db44e743f45aa730121e3fae42052c52c0af8b07c0f9d648153c715c7c662899",
+      "bytes": 3778
     }
-  }
+  },
+  "updated": "2026-12-06"
 }

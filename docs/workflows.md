@@ -137,6 +137,28 @@ uv run --locked python scripts/summarize_panel_comparison.py \
 
 The plan order begins with consensus. All predictions must have identical specimen order, truth and original argmax. `units` uses the patient-unit schema. The runner averages across classifier seeds, computes ranks and selection-frequency associations, and uses paired clustered uncertainty. Output fields named `alternative_*` refer to the single-split panels.
 
+### Least-frequency controls and additional metrics
+
+The December revision extends the fixed-panel comparison with randomly assembled least-frequency controls and paired intervals for macro-F1, accuracy, weighted-F1 and balanced accuracy. Generate the exact control memberships and an input-binding template:
+
+```bash
+uv run --locked python scripts/prepare_panel_controls.py \
+  --plan config/single_split_panels.json --out-dir work/panel_controls
+```
+
+This uses the original fold-specific top lists, ranks the ever-selected probes by selection count and resolves ties using NumPy default_rng seed 20261126. It generates ten panels, preserving selection order. For this analysis each chosen probe occurred in one fold. The generated plan retains the consensus and original single-split panels, and adds the controls. Bind the existing training template's `panel_plan` to `work/panel_controls/panel_controls.json`, and run `train_panel_comparison.py` tasks 0–9 as above. The common external matrix must meet coverage requirements for every included panel before fitting/evaluation; the adopted controls did not remove further samples. Each panel is fitted on the full development set with the same ten seeds and classifier settings.
+
+Bind the generated `panel_controls_summary.template.json` to the resulting original-argmax prediction files, trusted uncompressed model and patient-unit file. Then run:
+
+```bash
+uv run --locked python scripts/summarize_panel_controls.py \
+  --config work/panel_controls_summary.json --out-dir outputs/panel_controls
+```
+
+The runner compares the consensus mean with each comparator-family mean after averaging over matched seeds. It uses 2,000 paired patient-group bootstrap draws with seed 20261105, stratified by each group's truth-class set. Macro-F1 includes the full model class axis, while balanced accuracy uses represented truth classes. Intervals condition on the fitted models and fixed panels; they do not describe uncertainty over every possible least-frequency panel or between-study dependence. The released locked model and original panel remain unchanged.
+
+Use the original single-split plan and `summarize_panel_comparison.py` for the original selection-frequency correlation and its paired bootstrap interval. Controls have tied frequency and must not be included in that correlation. Table S6 contains updated aggregate results and exact control memberships. The new routines were checked against all adopted fitted-model point estimates and saved paired bootstrap draws; this code update did not refit the paper's models.
+
 ## Error patterns, geometry and purity
 
 `analyze_class_geometry.py` uses `config/workflows/geometry.json`. Its required inputs are the model, external matrix, predictions, canonical master and inventory. Optional `heldout` plus `recalls` add methylation-shift analysis; recalls has `tcga_label`, `heldout_recall`, `external_recall`. Optional `development` adds nearest-neighbor geometry. Remove both optional keys when a component is not requested, before binding the template.

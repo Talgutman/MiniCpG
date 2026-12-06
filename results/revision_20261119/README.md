@@ -9,7 +9,7 @@ Aggregate numerical data for Supplementary Tables S1–S27. Values retain source
 | S3 | External primary-tumor performance and matched original-prediction comparison | [1](Table_S03_01.tsv) · [2](Table_S03_02.tsv) · [3](Table_S03_03.tsv) · [4](Table_S03_04.tsv) · [5](Table_S03_05.tsv) · [6](Table_S03_06.tsv) · [7](Table_S03_07.tsv) |
 | S4 | Matched comparisons under original and reassigned predictions | [1](Table_S04_01.tsv) · [2](Table_S04_02.tsv) |
 | S5 | Panel-size sensitivity comparing MiniCpG K20 with MethyDeep | [1](Table_S05_01.tsv) |
-| S6 | Consensus and single-split panel performance | [1](Table_S06_01.tsv) · [2](Table_S06_02.tsv) · [3](Table_S06_03.tsv) · [4](Table_S06_04.tsv) |
+| S6 | Consensus, single-split and least-frequency panel performance | [1](Table_S06_01.tsv) · [2](Table_S06_02.tsv) · [3](Table_S06_03.tsv) · [4](Table_S06_04.tsv) · [5](Table_S06_05.tsv) |
 | S7 | Sensitivity of methylation geometry associations | [1](Table_S07_01.tsv) · [2](Table_S07_02.tsv) |
 | S8 | Tumor purity and classification errors in the TCGA held-out test set | [1](Table_S08_01.tsv) · [2](Table_S08_02.tsv) · [3](Table_S08_03.tsv) · [4](Table_S08_04.tsv) |
 | S9 | Primary-tumor recognition by source study and class | [1](Table_S09_01.tsv) |

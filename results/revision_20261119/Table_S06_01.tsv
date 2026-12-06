@@ -1,8 +1,17 @@
 Summary statistic	Estimate	95% CI lower	95% CI upper	Unit
 Consensus mean macro-F1	0.7137277760312845			Proportion
 Single-split-panel mean macro-F1	0.7095119115732961			Proportion
-Consensus minus single-split mean	0.4215864457988383	-0.5918062343095012	1.3098391879510891	Percentage points
+Consensus minus single-split mean: Macro-F1	0.4215864457988383	-0.5918062343095012	1.3098391879510891	Percentage points
 Selection-frequency association	0.13741497823819387	0.045270134446488315	0.24564397520324685	Spearman rho
 Consensus rank	37			Among 101 panels
 Seeds above single-split mean	8			Of 10 seeds
 Consensus minus lowest-performing single-split panel	4.9114122418903445			Percentage points
+				
+Consensus minus single-split mean: Accuracy	1.6633082234776997	1.1087213384213586	2.1874696596768795	Percentage points
+Consensus minus single-split mean: Weighted-F1	1.4191061816077766	0.9328677240526417	1.9149063243466622	Percentage points
+Consensus minus single-split mean: Balanced accuracy	0.8193989530099866	-0.1949408252310525	1.6906344217079716	Percentage points
+Least-frequency-panel mean macro-F1	0.6784367858560708			Proportion
+Consensus minus least-frequency mean: Macro-F1	3.529099017521342	2.0803093342513725	4.8528960316948355	Percentage points
+Consensus minus least-frequency mean: Accuracy	5.803201506591327	4.837878685651247	6.698872613415922	Percentage points
+Consensus minus least-frequency mean: Weighted-F1	5.584338150007106	4.735861289403621	6.382592476134925	Percentage points
+Consensus minus least-frequency mean: Balanced accuracy	5.142005897763813	3.6013828385494584	6.559878605633422	Percentage points

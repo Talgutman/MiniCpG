@@ -1,5 +1,11 @@
 # Changelog
 
+## December 2026 consensus comparison update
+
+- Add reproducible least-frequency control construction and four-metric paired comparison.
+- Refresh aggregate Table S6 and control memberships; preserve the locked model and original single-split correlation workflow.
+
+
 ## 0.2.0 — 2026-11-23
 
 - Align controlled comparisons with the MiniCpG-only manuscript scope; add the audited external accession manifest and approved supplementary updates.
