@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "status": "post-release analysis update",
-  "scope": "December consensus-comparison code and aggregate S6 update; locked v0.2.0 model and prior release tags unchanged",
+  "version": "0.3.0",
+  "status": "versioned manuscript release",
+  "scope": "Revised manuscript software, including December consensus-panel comparisons; trained classifier, panel and external cohort manifest unchanged",
   "files": {
     ".gitattributes": {
       "sha256": "9e32196effd6b18abb2adfca0ae57b2ffde6f47fbc2d1e4685f2211cc64f2ebc",
@@ -20,20 +20,20 @@
       "bytes": 5
     },
     "CHANGELOG.md": {
-      "sha256": "dbfa1f5694229d133a4c76aa85c198c690c7e314d00618163883ce12e16fffb8",
-      "bytes": 1589
+      "sha256": "6ab5ed539f814d4164bedd91e7bd874c033be0f8fd7805bc9dbb6fb63865aa6b",
+      "bytes": 1793
     },
     "CITATION.cff": {
-      "sha256": "6ce0aaa725ae120d6f23a00117b63f85978a88d796b33d3887e0477450cf7107",
-      "bytes": 845
+      "sha256": "c764f43e71601d8fc68f57364243857d647f3914becc897b3ad1955488ea4a5f",
+      "bytes": 909
     },
     "LICENSE": {
       "sha256": "07c024392c200cd82b2a4191a90c8df317c9d07d72a8bc227fb4267c4945f242",
       "bytes": 2817
     },
     "README.md": {
-      "sha256": "528c1c67fa54e748064b05330a8295a5301e1543aa8baebb57015f099e0ed26e",
-      "bytes": 4640
+      "sha256": "0d22b62a12d73df42b6498d219158d8ce98132b736cc803bd8c1e91a132f63d3",
+      "bytes": 4699
     },
     "config/assay_cost.json": {
       "sha256": "7d4d04f869ae71e13ee7e1f3bb1c75a86bf7b91a44d25433fef70fb1fb166ee7",
@@ -184,7 +184,7 @@
       "bytes": 2612
     },
     "pyproject.toml": {
-      "sha256": "dbdd9f281acefb57264da8ae7e098ceabe7840110240e890d2ec522ce449497e",
+      "sha256": "7cbc4df8d2feda6b122d547bd91d8aa8d932d68662af2c258c9265e578ff6a94",
       "bytes": 816
     },
     "resources/class_maps/tcga_classes_protocolB_min50_merged.tsv": {
@@ -768,7 +768,7 @@
       "bytes": 950
     },
     "src/minicpg/__init__.py": {
-      "sha256": "0a5c322512305af6d36c4ec0061d74541074c7816570c9b35c83b6e71650efc5",
+      "sha256": "b8409adf39d3dddc054a01edb558fddbc3be83533c2ff33b550d108ec73bf9fc",
       "bytes": 89
     },
     "src/minicpg/analysis_io.py": {
@@ -816,7 +816,7 @@
       "bytes": 1333
     },
     "uv.lock": {
-      "sha256": "6eb6d2e89039e88ee6cc999eb480fec2e10fdb350ff827d350ac5c617b473275",
+      "sha256": "fb50b792083048e0e25dd15442ffd8daa259704fd1cf1ab4ee2c3c90fc4fcf56",
       "bytes": 106670
     },
     "results/revision_20261119/Table_S06_05.tsv": {
@@ -840,5 +840,5 @@
       "bytes": 3778
     }
   },
-  "updated": "2026-12-06"
+  "updated": "2026-12-09"
 }

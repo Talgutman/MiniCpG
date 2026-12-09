@@ -1,6 +1,9 @@
 # Changelog
 
-## December 2026 consensus comparison update
+## 0.3.0 — 2026-12-09
+
+- Freeze the manuscript version, including the December consensus-comparison update, with matching package and citation metadata.
+- Retain the trained classifier, panel, preprocessing and external cohort manifest unchanged.
 
 - Add reproducible least-frequency control construction and four-metric paired comparison.
 - Refresh aggregate Table S6 and control memberships; preserve the locked model and original single-split correlation workflow.
